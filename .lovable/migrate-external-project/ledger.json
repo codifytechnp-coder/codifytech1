@@ -1,0 +1,54 @@
+{
+  "source": "code-archive",
+  "capabilities": [
+    {
+      "capability": "Website code and sections",
+      "source": "React/Vite static website",
+      "outcome": "Adapted to the existing TanStack application while retaining named sections; bilingual upgrade verified",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Database, records, auth identities and authorization",
+      "source": "No database or authentication call sites in supplied source",
+      "outcome": "Not applicable",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "Contact form",
+      "source": "Client-only simulated success; no delivery service",
+      "outcome": "Verified email draft handoff; actual sending depends on the visitor's email app",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "Storage and uploaded file bytes",
+      "source": "Image logo only",
+      "outcome": "Replaced with transparent code-built SVG and matching favicon",
+      "status": "verified",
+      "next_action": null
+    },
+    {
+      "capability": "External providers, endpoints, callbacks, webhooks, schedules and secrets",
+      "source": "No integrations detected in application call sites",
+      "outcome": "Not applicable; partner names are visual badges only",
+      "status": "not_applicable",
+      "next_action": null
+    },
+    {
+      "capability": "Cutover",
+      "source": "No production URL supplied",
+      "outcome": "Preview only; publishing remains user controlled",
+      "status": "pending",
+      "next_action": "Publish when ready"
+    },
+    {
+      "capability": "Verification",
+      "source": "Requested bilingual website upgrade",
+      "outcome": "Four tests passed; desktop/mobile, Nepali switching, project navigation, email draft and portraits checked with no runtime errors",
+      "status": "verified",
+      "next_action": null
+    }
+  ]
+}
