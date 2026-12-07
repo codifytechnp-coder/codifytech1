@@ -4,7 +4,7 @@ export function Brand({ slogan = false }: { slogan?: boolean }) {
     <a href="/#top" className="brand" aria-label="CodifyTech home">
       <img
         className="brand-logo"
-        src="/images/codifytech-logo.webp"
+        src="/images/codifytech-logo.png"
         width={390}
         height={307}
         alt="CodifyTech Logo"
